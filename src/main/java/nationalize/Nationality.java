@@ -5,6 +5,13 @@ import lombok.Data;
 
 import java.util.List;
 
+/**
+ * Stores the possible countries of origin for a last name
+ *
+ * @param count the number of rows examined
+ * @param name a lst name for which the possible countries of origin are predicted
+ * @param countries a list of the most likely countries
+ */
 
 @Data
 public class Nationality {
